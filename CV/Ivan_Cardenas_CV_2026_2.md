@@ -18,7 +18,7 @@ stylesheet: cv-style.css
         <a href=https://ivan-cardenas.github.io/ style="text-decoration:none; color:var(--navy);">Website</a>  <span style="color:#ccc; margin: 0 6px;">|</span>
         <a href="https://linkedin.com/in/ivancardenasleon" style="text-decoration:none; color:var(--navy);">LinkedIn</a>  <span style="color:#ccc; margin: 0 6px;">|</span>
         <a href="https://github.com/ivan-cardenas/" style="text-decoration:none; color:var(--navy);">Github</a>  <span style="color:#ccc; margin: 0 6px;">|</span>
-        <a href="mailto:ilcardenas26@gmail.com" style="text-decoration:none; color:var(--navy);">ilcardenas26@gmail.com</a> <span style="color:#ccc; margin: 0 6px;">|</span>
+        <a href="mailto:ivanl.cardenasleon@gmail.com" style="text-decoration:none; color:var(--navy);">ivanl.cardenasleon@gmail.com</a> <span style="color:#ccc; margin: 0 6px;">|</span>
         <a href="tel:+310686185983" style="text-decoration:none; color:var(--navy);">+31 0686185983</a>
     </p>
     </td>
@@ -147,6 +147,17 @@ ORCID: [0009-0005-0245-633X](https://orcid.org/0009-0005-0245-633X) · [Universi
 
 
 ## 2026
+**[Where to start with urban Digital Twins? Backward-chaining key indicators for cross-sector water, heat, and housing impact analysis](https://doi.org/10.1016/j.compenvurbsys.2026.102512)**
+Cárdenas-León, I., Nourian, P., Koeva, M. N. & Pfeffer, K. · Jan 2027
+*Computers, Environment and Urban Systems*, 150, 102512.
+Research output: Contribution to journal › Article › peer-review
+🔓 Open Access
+
+**[From Planning Question to Spatial Database: A Geospatial Data Scheme-Aware Importer for Urban Digital Twins](https://doi.org/0.5194/isprs-annals-XII-4-W2-2026-33-2026)**
+Cárdenas-León, I., Koeva, M., Nourian, P. & Pfeffer, K. · Sep 2026
+*ISPRS Annals, XIX, 4, W2, 33 p., 2026.
+Research output: Contribution to journal › Article › peer-review
+🔓 Open Access
 
 **[BibTeX Enricher](https://doi.org/10.5281/ZENODO.18980531)** *(Software)*
 Cardenas-Leon, I. · 12 Mar 2026

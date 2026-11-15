@@ -24,12 +24,14 @@ stylesheet: ./cv-style.css
 ---
 19th of October, 2026
 <br><br>
-**Ivar Kolvoort   
-**<br>
+
+**Ivar Kolvoort**
+<br>
 Head of AI Living Lab
 <br>
-**Universiteit van Amsterdam
-**<br>
+
+**Universiteit van Amsterdam**
+<br>
 Amsterdam, Netherlands
 <br><br>
 
@@ -42,11 +44,11 @@ Dear Ivar Kolvoort,
 I am a final-year PhD candidate in Urban Digital Twins at the ITC Faculty of the University of Twente, and I would like to apply for the position of AI Expert at the AI Living Lab. With eight years of experience as an Environmental Engineer and researcher, I combine strong coding skills with a habit of testing new AI tools on real research problems, and I enjoy helping others do the same.
 <br><br>
 
-In my current research I am developing an open-source Urban Digital Twin platform across three urban sectors: drinking water supply, heat stress, and housing provision. Alongside this, I have built operational tools: a bibliographic reference enricher through CrossRef, OpenAlex and Semantic Scholar; a Streamlit web application for Circular Energy scenario analysis; and a Python Panel monitoring dashboard for Vitens, the Dutch drinking water authority. I build these with LLM assistants and agentic tools such as Claude Code, Codex and Windsurf, which have drastically reduced the time I spend writing code and given me more time to think about the questions and problems my research is answering. Likewise, I keep myself up-to-date with faster literature search using tools like Asta and I am currently learning the specifics of Elsevier's Leapspace.
+In my current research I am developing an open-source Urban Digital Twin platform across three urban sectors: drinking water supply, heat stress, and housing provision. Alongside this, I have built operational tools: a bibliographic reference enricher through CrossRef, OpenAlex and Semantic Scholar; a Streamlit web application for Circular Energy scenario analysis; and a Python Panel monitoring dashboard for Vitens, the Dutch drinking water authority. I build these with LLM assistants and agentic tools such as Claude Code, Codex and Windsurf, which have drastically reduced the time I spend writing code and given me more time to think about the questions and problems my research is answering. 
 
 <br>
 
-To make this repeatable, I have built my own skills and plugins for prototyping, including UX design, software architecture, knowledge-graph building with Graphify, RAG, speech-to-text and deep research assistants. I validate AI-generated code and outputs with test cases and manual review, and I document where AI was used so that the work stays reproducible. This setup not only saves me time, but has also been a great learning experience, and I am excited to keep learning and to share my knowledge with other researchers.
+To make this repeatable, I have built my own skills and plugins for prototyping, including UX design, software architecture, knowledge-graph building with Graphify, RAG, speech-to-text and deep research assistants. I validate AI-generated code and outputs with test cases and manual review, compare with up-to-date literature search using tools like Asta or Elsevier's Leapspace, and I document where AI was used so that the work stays reproducible. This setup not only saves me time, but has also been a great learning experience, and I am excited to keep learning and to share my knowledge with other researchers.
 
 <!-- Before my PhD, I applied the same mindset in consulting. For instance, at Philips, I replaced a manual biodiversity spreadsheet workflow with an interactive global site map that integrates satellite and API-based land-use data .  -->
 <br>
