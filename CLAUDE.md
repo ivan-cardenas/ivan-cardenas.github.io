@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Ivan Cardenas's personal academic site, published via GitHub Pages at `https://ivan-cardenas.github.io/`. It is a static, hand-written site: there is no build step, package manager, linter, or test suite. Edit the files and open them in a browser (or serve the folder with any static server, e.g. `python -m http.server`) to check the result. Pushing to `main` deploys.
+Ivan Cardenas's personal academic site, published via GitHub Pages on the custom domain `https://ivancardenas.co/` (see `CNAME`; `ivan-cardenas.github.io` redirects to it). Canonical, Open Graph, JSON-LD, `sitemap.xml` and `robots.txt` use the custom domain. It is a static, hand-written site: there is no build step, package manager, linter, or test suite. Edit the files and open them in a browser (or serve the folder with any static server, e.g. `python -m http.server`) to check the result. Pushing to `main` deploys.
 
 ## Structure
 
