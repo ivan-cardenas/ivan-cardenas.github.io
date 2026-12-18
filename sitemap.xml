@@ -3,8 +3,29 @@
 
   <url>
     <loc>https://ivan-cardenas.github.io/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://ivan-cardenas.github.io/Pages/About-me.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ivan-cardenas.github.io/Pages/Cartographic-Portfolio.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ivan-cardenas.github.io/Presentation/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 
   <url>
@@ -21,9 +42,9 @@
 
   <url>
     <loc>https://ivan-cardenas.github.io/Blog/Academia/Should_Academic_Publishing_Be_Flipped.html</loc>
+    <lastmod>2025-03-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2025-03-02</lastmod>
   </url>
 
 </urlset>

@@ -17,7 +17,7 @@
     padding: 4px 14px;
     background: var(--accent-dim);
     color: var(--accent);
-    border: 1px solid rgba(184, 71, 42, 0.25);
+    border: 1px solid rgba(23, 104, 143, 0.25);
     border-radius: 100px;
     font-size: 0.75rem;
     font-weight: 700;
@@ -278,7 +278,7 @@
 
 .blog-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(184, 71, 42, 0.45);
+    border-color: rgba(23, 104, 143, 0.45);
     box-shadow: var(--shadow);
 }
 
