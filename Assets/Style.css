@@ -1374,3 +1374,14 @@ section[id], header[id] { scroll-margin-top: 68px; }
 .hero--compact .hero__title { margin-bottom: .75rem; }
 .hero--compact .hero__subtitle { margin-bottom: 1.75rem; }
 .hero--compact .hero__actions { flex-wrap: wrap; }
+
+
+/* Home "About" teaser grid and Background page contents bar */
+.more-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-top: 1.75rem; }
+.more-grid a { display: block; height: 100%; padding: 1rem 1.15rem; background: var(--bg, #fff); border: 1px solid var(--border); border-radius: 10px; text-decoration: none; transition: border-color .2s, transform .2s; }
+.more-grid a:hover, .more-grid a:focus-visible { border-color: var(--accent); transform: translateY(-2px); }
+.more-grid b { display: block; font-family: var(--font-display); color: var(--text-strong); }
+.more-grid span { display: block; font-size: .95rem; color: var(--text-muted); margin-top: .2rem; }
+.page-toc { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: 1.5rem; }
+.page-toc a { padding: .35rem .9rem; border: 1px solid var(--border); border-radius: 999px; font-weight: 600; text-decoration: none; color: var(--text-strong); }
+.page-toc a:hover { border-color: var(--accent); color: var(--accent); }
