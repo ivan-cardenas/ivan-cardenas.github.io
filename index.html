@@ -145,14 +145,57 @@
             <div class="home-hero__text">
                 <h1 class="home-hero__title">
                     <span class="home-hero__name">Iván Cárdenas-León</span>
-                    <span class="home-hero__claim">I build urban digital twins that show how a city's water, heat and housing affect each other.</span>
+                    <span class="home-hero__claim">I turn spatial data into maps, models and tools people use to make decisions.</span>
                 </h1>
-                <p class="home-hero__lede">PhD candidate at ITC, University of Twente, and GIS specialist.</p>
+                <p class="home-hero__lede">Ten years in GIS: six in Colombia and four in research, now building urban digital twins.</p>
                 <div class="home-hero__actions">
                     <a href="#portfolio" class="btn btn--primary">See my projects</a>
                 </div>
             </div>
-            <img class="home-hero__photo" src="Assets/Images/enschede-twin.jpg" width="1600" height="1014" alt="Map of central Enschede with buildings and trees, from the thermal comfort digital twin">
+            <div class="stack-wrap">
+                <div class="stack" role="img" aria-label="Three map layers of a city, water supply, urban heat and housing, separating and then combining into one model.">
+                    <div class="stack__scene" aria-hidden="true">
+                        <div class="layer layer--water">
+                            <svg viewBox="0 0 200 200" preserveAspectRatio="none">
+                                <rect width="200" height="200" fill="#17688f" fill-opacity=".10"/>
+                                <path d="M-10 150 C 30 120, 50 170, 90 120 S 150 80, 210 40" fill="none" stroke="#17688f" stroke-width="12" stroke-opacity=".35" stroke-linecap="round"/>
+                                <path d="M-10 150 C 30 120, 50 170, 90 120 S 150 80, 210 40" fill="none" stroke="#17688f" stroke-width="3" stroke-linecap="round"/>
+                                <g fill="none" stroke="#17688f" stroke-opacity=".5" stroke-width="1">
+                                    <path d="M0 60 C 40 40, 80 70, 120 50 S 180 30, 200 45"/><path d="M0 80 C 40 60, 80 90, 120 70 S 180 50, 200 65"/><path d="M0 180 C 50 165, 90 190, 140 170 S 190 160, 200 165"/>
+                                </g>
+                                <g class="pipe" fill="none" stroke="#0d1b24" stroke-width="2"><path d="M30 20 V 100 H 110 V 190"/><path d="M110 100 H 175 V 150"/></g>
+                                <g fill="#0d1b24"><circle cx="30" cy="20" r="5"/><circle cx="110" cy="100" r="5"/><circle cx="110" cy="190" r="5"/><circle cx="175" cy="150" r="5"/></g>
+                            </svg>
+                        </div>
+                        <div class="layer layer--heat">
+                            <svg viewBox="0 0 200 200" preserveAspectRatio="none">
+                                <defs>
+                                    <radialGradient id="hg"><stop offset="0" stop-color="#d9482b" stop-opacity=".95"/><stop offset=".55" stop-color="#e98a2b" stop-opacity=".55"/><stop offset="1" stop-color="#f0c040" stop-opacity="0"/></radialGradient>
+                                </defs>
+                                <rect width="200" height="200" fill="#f0c040" fill-opacity=".10"/>
+                                <g><circle class="heat-blob" cx="70" cy="75" r="62" fill="url(#hg)"/><circle class="heat-blob" cx="145" cy="130" r="52" fill="url(#hg)"/><circle class="heat-blob" cx="60" cy="160" r="34" fill="url(#hg)"/></g>
+                                <g fill="none" stroke="#d9482b" stroke-opacity=".5" stroke-width="1"><circle cx="70" cy="75" r="30"/><circle cx="70" cy="75" r="46"/><circle cx="145" cy="130" r="26"/><circle cx="145" cy="130" r="40"/></g>
+                            </svg>
+                        </div>
+                        <div class="layer layer--housing">
+                            <svg viewBox="0 0 200 200" preserveAspectRatio="none">
+                                <rect width="200" height="200" fill="#b9801a" fill-opacity=".07"/>
+                                <g fill="#b9801a">
+                                    <rect x="14" y="14" width="34" height="26" fill-opacity=".85"/><rect x="56" y="14" width="22" height="26" fill-opacity=".45"/><rect x="86" y="14" width="40" height="26" fill-opacity=".7"/><rect x="134" y="14" width="52" height="26" fill-opacity=".35"/>
+                                    <rect x="14" y="50" width="22" height="40" fill-opacity=".5"/><rect x="44" y="50" width="48" height="40" fill-opacity=".9"/><rect x="100" y="50" width="30" height="40" fill-opacity=".4"/><rect x="138" y="50" width="48" height="40" fill-opacity=".75"/>
+                                    <rect x="14" y="100" width="40" height="30" fill-opacity=".7"/><rect x="62" y="100" width="26" height="30" fill-opacity=".35"/><rect x="96" y="100" width="34" height="30" fill-opacity=".85"/><rect x="138" y="100" width="48" height="30" fill-opacity=".5"/>
+                                    <rect x="14" y="140" width="30" height="46" fill-opacity=".4"/><rect x="52" y="140" width="52" height="46" fill-opacity=".8"/><rect x="112" y="140" width="22" height="46" fill-opacity=".6"/><rect x="142" y="140" width="44" height="46" fill-opacity=".45"/>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <ul class="legend" aria-label="The three layers">
+                    <li class="legend__item legend__item--water"><i></i><b>Water supply</b></li>
+                    <li class="legend__item legend__item--heat"><i></i><b>Urban heat</b></li>
+                    <li class="legend__item legend__item--housing"><i></i><b>Housing</b></li>
+                </ul>
+            </div>
         </div>
     </header>
 

@@ -1410,3 +1410,7 @@ section[id], header[id] { scroll-margin-top: 68px; }
 @media (max-width: 860px) {
     .home .home-hero__inner { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Layer stack on the blue hero */
+.home .home-hero .legend__item, .home .home-hero .legend__item b { color: #fff; }
+.home .home-hero { overflow: hidden; }
