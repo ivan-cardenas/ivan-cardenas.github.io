@@ -16,7 +16,7 @@
     <meta name="description" content="PhD candidate at the University of Twente building urban digital twins and planning support systems. Papers, web maps, projects and teaching.">
     <meta name="author" content="Iván Cárdenas-León">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#eef1ee">
+    <meta name="theme-color" content="#0b3a52">
     <link rel="canonical" href="https://ivancardenas.co/">
 
     <!-- Open Graph -->
@@ -121,20 +121,16 @@
 
     <meta name="google-site-verification" content="52-_BgyLt-pAYaKgX_rhFwinLBszolbk62l7hnNeMtY" />
 </head>
-<body>
+<body class="home">
     <a href="#main" class="skip-link">Skip to content</a>
 
     <!-- ===== NAVIGATION ===== -->
     <nav class="nav" id="navbar" aria-label="Main">
         <a href="#home" class="nav__logo" aria-label="Iván Cárdenas-León, home">Iván C<span>.</span></a>
         <ul class="nav__links" id="nav-links">
-            <li><a href="#research">Research</a></li>
-            <li><a href="#portfolio" class="nav__strong">Portfolio</a></li>
-            <li><a href="Pages/Publications.html" class="nav__strong">Publications</a></li>
-            <li><a href="Pages/Background.html">Background</a></li>
-            <li><a href="Blog.html">Blog</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="Pages/Publications.html">Publications</a></li>
             <li><a href="#contact">Contact</a></li>
-            <li><a href="https://overlaymaps.com" target="_blank" rel="noopener" class="nav__store">Store <i class="fas fa-arrow-up-right-from-square" style="font-size:.7em" aria-hidden="true"></i></a></li>
         </ul>
         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
             <i class="fas fa-bars" aria-hidden="true"></i>
@@ -151,158 +147,19 @@
                     <span class="home-hero__name">Iván Cárdenas-León</span>
                     <span class="home-hero__claim">I build urban digital twins that show how a city's water, heat and housing affect each other.</span>
                 </h1>
-                <p class="home-hero__lede">I'm a PhD candidate at ITC, University of Twente, and a GIS specialist. I turn spatial data into maps, dashboards and models that planners, water utilities and local governments can act on.</p>
+                <p class="home-hero__lede">PhD candidate at ITC, University of Twente, and GIS specialist.</p>
                 <div class="home-hero__actions">
-                    <a href="#portfolio" class="btn btn--primary">Open the projects</a>
-                    <a href="#work" class="btn btn--outline">What I've done</a>
+                    <a href="#portfolio" class="btn btn--primary">See my projects</a>
                 </div>
             </div>
-
-            <div class="stack-wrap">
-                <div class="stack" role="img" aria-label="Three map layers of a city, water supply, urban heat and housing, separating and then combining into one model.">
-                    <div class="stack__scene" aria-hidden="true">
-                        <div class="layer layer--water">
-                            <svg viewBox="0 0 200 200" preserveAspectRatio="none">
-                                <rect width="200" height="200" fill="#17688f" fill-opacity=".10"/>
-                                <path d="M-10 150 C 30 120, 50 170, 90 120 S 150 80, 210 40" fill="none" stroke="#17688f" stroke-width="12" stroke-opacity=".35" stroke-linecap="round"/>
-                                <path d="M-10 150 C 30 120, 50 170, 90 120 S 150 80, 210 40" fill="none" stroke="#17688f" stroke-width="3" stroke-linecap="round"/>
-                                <g fill="none" stroke="#17688f" stroke-opacity=".5" stroke-width="1">
-                                    <path d="M0 60 C 40 40, 80 70, 120 50 S 180 30, 200 45"/><path d="M0 80 C 40 60, 80 90, 120 70 S 180 50, 200 65"/><path d="M0 180 C 50 165, 90 190, 140 170 S 190 160, 200 165"/>
-                                </g>
-                                <g class="pipe" fill="none" stroke="#0d1b24" stroke-width="2"><path d="M30 20 V 100 H 110 V 190"/><path d="M110 100 H 175 V 150"/></g>
-                                <g fill="#0d1b24"><circle cx="30" cy="20" r="5"/><circle cx="110" cy="100" r="5"/><circle cx="110" cy="190" r="5"/><circle cx="175" cy="150" r="5"/></g>
-                            </svg>
-                        </div>
-                        <div class="layer layer--heat">
-                            <svg viewBox="0 0 200 200" preserveAspectRatio="none">
-                                <defs>
-                                    <radialGradient id="hg"><stop offset="0" stop-color="#d9482b" stop-opacity=".95"/><stop offset=".55" stop-color="#e98a2b" stop-opacity=".55"/><stop offset="1" stop-color="#f0c040" stop-opacity="0"/></radialGradient>
-                                </defs>
-                                <rect width="200" height="200" fill="#f0c040" fill-opacity=".10"/>
-                                <g><circle class="heat-blob" cx="70" cy="75" r="62" fill="url(#hg)"/><circle class="heat-blob" cx="145" cy="130" r="52" fill="url(#hg)"/><circle class="heat-blob" cx="60" cy="160" r="34" fill="url(#hg)"/></g>
-                                <g fill="none" stroke="#d9482b" stroke-opacity=".5" stroke-width="1"><circle cx="70" cy="75" r="30"/><circle cx="70" cy="75" r="46"/><circle cx="145" cy="130" r="26"/><circle cx="145" cy="130" r="40"/></g>
-                            </svg>
-                        </div>
-                        <div class="layer layer--housing">
-                            <svg viewBox="0 0 200 200" preserveAspectRatio="none">
-                                <rect width="200" height="200" fill="#b9801a" fill-opacity=".07"/>
-                                <g fill="#b9801a">
-                                    <rect x="14" y="14" width="34" height="26" fill-opacity=".85"/><rect x="56" y="14" width="22" height="26" fill-opacity=".45"/><rect x="86" y="14" width="40" height="26" fill-opacity=".7"/><rect x="134" y="14" width="52" height="26" fill-opacity=".35"/>
-                                    <rect x="14" y="50" width="22" height="40" fill-opacity=".5"/><rect x="44" y="50" width="48" height="40" fill-opacity=".9"/><rect x="100" y="50" width="30" height="40" fill-opacity=".4"/><rect x="138" y="50" width="48" height="40" fill-opacity=".75"/>
-                                    <rect x="14" y="100" width="40" height="30" fill-opacity=".7"/><rect x="62" y="100" width="26" height="30" fill-opacity=".35"/><rect x="96" y="100" width="34" height="30" fill-opacity=".85"/><rect x="138" y="100" width="48" height="30" fill-opacity=".5"/>
-                                    <rect x="14" y="140" width="30" height="46" fill-opacity=".4"/><rect x="52" y="140" width="52" height="46" fill-opacity=".8"/><rect x="112" y="140" width="22" height="46" fill-opacity=".6"/><rect x="142" y="140" width="44" height="46" fill-opacity=".45"/>
-                                </g>
-                            </svg>
-                        </div>
-                    </div>
-                </div>
-                <ul class="legend" aria-label="The three layers">
-                    <li class="legend__item legend__item--water"><i></i><b>Water supply</b></li>
-                    <li class="legend__item legend__item--heat"><i></i><b>Urban heat</b></li>
-                    <li class="legend__item legend__item--housing"><i></i><b>Housing</b></li>
-                </ul>
-            </div>
+            <img class="home-hero__photo" src="Assets/Images/enschede-twin.jpg" width="1600" height="1014" alt="Map of central Enschede with buildings and trees, from the thermal comfort digital twin">
         </div>
     </header>
 
-    <!-- ===== WHAT I'VE DONE ===== -->
-    <section class="section section--alt" id="work" aria-labelledby="work-title">
-        <div class="wrap">
-            <div class="section__header">
-                <h2 class="section__title" id="work-title">What I've built, delivered and published</h2>
-                <p class="section__desc">The short version of ten years in GIS, in the order a planner or a hiring manager would ask.</p>
-            </div>
-            <dl class="did">
-                <div class="did__row reveal reveal-delay-1">
-                    <dt><i class="fas fa-cubes" aria-hidden="true"></i>Built</dt>
-                    <dd>An open-source urban digital twin platform with GeoDjango, PostGIS, React and TiTiler. A query builder based on directed acyclic graphs replaces hand-written SQL workflows across water supply, heat stress and housing.<small>Not yet published.</small></dd>
-                </div>
-                <div class="did__row reveal reveal-delay-2">
-                    <dt><i class="fas fa-droplet" aria-hidden="true"></i>Delivered</dt>
-                    <dd>A water supply decision support system for Vitens, written in Python and Panel. It compares supply security, environmental impact and cost across future scenarios.</dd>
-                </div>
-                <div class="did__row reveal reveal-delay-3">
-                    <dt><i class="fas fa-file-lines" aria-hidden="true"></i>Published</dt>
-                    <dd>Peer-reviewed papers on digital twins for urban planning in <em>Computers, Environment and Urban Systems</em>, <em>Sustainable Cities and Society</em>, <em>Data in Brief</em> and the ISPRS series. <a href="Pages/Publications.html">See all publications</a>.</dd>
-                </div>
-                <div class="did__row reveal reveal-delay-4">
-                    <dt><i class="fas fa-code-branch" aria-hidden="true"></i>Released</dt>
-                    <dd>BibTeX Enricher, an open-source tool that fills in missing BibTeX metadata from seven academic databases. <a href="https://ivan-cardenas.github.io/bib-enricher/" target="_blank" rel="noopener">Try it</a>.</dd>
-                </div>
-                <div class="did__row reveal reveal-delay-5">
-                    <dt><i class="fas fa-chalkboard-user" aria-hidden="true"></i>Taught</dt>
-                    <dd>Digital Twins for the MSc in Geographical Information Sciences (UNIGIS, Vrije Universiteit Amsterdam), plus workshops and guest lectures at the University of Twente. <a href="Pages/Background.html#teaching">See the courses</a>.</dd>
-                </div>
-                <div class="did__row reveal reveal-delay-5">
-                    <dt><i class="fas fa-handshake" aria-hidden="true"></i>Consulted</dt>
-                    <dd>For ten clients in Colombia over five years, on flood and hydrological models, environmental impact assessments, territorial development plans and drone mapping.</dd>
-                </div>
-                <div class="did__row reveal reveal-delay-5">
-                    <dt><i class="fas fa-map-location-dot" aria-hidden="true"></i>Mapped</dt>
-                    <dd>Maps and web maps for Philips, the municipality of Enschede and the city of Tshwane. Won best cartography at the ESRI Colombia map gallery in 2020. <a href="Pages/Cartographic-Portfolio.html">Open the cartographic portfolio</a>.</dd>
-                </div>
-            </dl>
-        </div>
-    </section>
+    
 
 
-    <!-- ===== STORY (scroll-driven) ===== -->
-    <section class="section story" id="story" data-step="4" aria-labelledby="story-title">
-        <div class="wrap">
-            <div class="section__header">
-                <h2 class="section__title" id="story-title">How I got here: from water to one model of the whole city</h2>
-                <p class="section__desc">Four chapters. Each one added a layer to what I can do. Scroll to watch the stack build.</p>
-            </div>
-            <div class="story__grid">
-                <div class="story__sticky">
-                    <p class="story__year" id="story-year" aria-hidden="true">2023&ndash;now</p>
-                    <div class="stack" role="img" aria-label="Map layers added chapter by chapter: water, land and plans, heat, then all connected in one model.">
-                        <div class="stack__scene" aria-hidden="true">
-                            <div class="slayer slayer--water">
-                                <svg viewBox="0 0 200 200" preserveAspectRatio="none"><rect width="200" height="200" fill="#17688f" fill-opacity=".10"/><path d="M-10 150 C 30 120, 50 170, 90 120 S 150 80, 210 40" fill="none" stroke="#17688f" stroke-width="12" stroke-opacity=".35" stroke-linecap="round"/><path d="M-10 150 C 30 120, 50 170, 90 120 S 150 80, 210 40" fill="none" stroke="#17688f" stroke-width="3" stroke-linecap="round"/><g fill="none" stroke="#17688f" stroke-opacity=".5"><path d="M0 60 C 40 40, 80 70, 120 50 S 180 30, 200 45"/><path d="M0 80 C 40 60, 80 90, 120 70 S 180 50, 200 65"/></g></svg>
-                            </div>
-                            <div class="slayer slayer--heat">
-                                <svg viewBox="0 0 200 200" preserveAspectRatio="none"><defs><radialGradient id="hg2"><stop offset="0" stop-color="#d9482b" stop-opacity=".95"/><stop offset=".55" stop-color="#e98a2b" stop-opacity=".55"/><stop offset="1" stop-color="#f0c040" stop-opacity="0"/></radialGradient></defs><rect width="200" height="200" fill="#f0c040" fill-opacity=".10"/><circle cx="70" cy="75" r="62" fill="url(#hg2)"/><circle cx="145" cy="130" r="52" fill="url(#hg2)"/><circle cx="60" cy="160" r="34" fill="url(#hg2)"/></svg>
-                            </div>
-                            <div class="slayer slayer--housing">
-                                <svg viewBox="0 0 200 200" preserveAspectRatio="none"><rect width="200" height="200" fill="#b9801a" fill-opacity=".07"/><g fill="#b9801a"><rect x="14" y="14" width="34" height="26" fill-opacity=".85"/><rect x="56" y="14" width="22" height="26" fill-opacity=".45"/><rect x="86" y="14" width="40" height="26" fill-opacity=".7"/><rect x="134" y="14" width="52" height="26" fill-opacity=".35"/><rect x="14" y="50" width="22" height="40" fill-opacity=".5"/><rect x="44" y="50" width="48" height="40" fill-opacity=".9"/><rect x="100" y="50" width="30" height="40" fill-opacity=".4"/><rect x="138" y="50" width="48" height="40" fill-opacity=".75"/><rect x="14" y="100" width="40" height="30" fill-opacity=".7"/><rect x="62" y="100" width="26" height="30" fill-opacity=".35"/><rect x="96" y="100" width="34" height="30" fill-opacity=".85"/><rect x="138" y="100" width="48" height="30" fill-opacity=".5"/><rect x="14" y="140" width="30" height="46" fill-opacity=".4"/><rect x="52" y="140" width="52" height="46" fill-opacity=".8"/><rect x="112" y="140" width="22" height="46" fill-opacity=".6"/><rect x="142" y="140" width="44" height="46" fill-opacity=".45"/></g></svg>
-                            </div>
-                            <div class="story__axis"></div>
-                        </div>
-                    </div>
-                    <ul class="legend legend--story" aria-label="Layers added so far">
-                        <li class="legend__item sl-1" style="--c:var(--accent)"><i></i><b>Water</b><span>Water and waste as systems, from engineering</span></li>
-                        <li class="legend__item sl-2" style="--c:var(--housing)"><i></i><b>Land and plans</b><span>Maps, impact studies and territorial plans for clients</span></li>
-                        <li class="legend__item sl-3" style="--c:var(--heat)"><i></i><b>Heat and waste twins</b><span>Digital twins in the Netherlands and South Africa</span></li>
-                        <li class="legend__item sl-4" style="--c:var(--text-strong)"><i></i><b>One model</b><span>Water, heat and housing connected for planners</span></li>
-                    </ul>
-                </div>
-
-                <ol class="story__steps">
-                    <li class="story-step" data-step="1" data-year="2009&ndash;2015">
-                        <p class="story-step__when">2009&ndash;2015 &middot; Bogotá</p>
-                        <h3>An engineer who wasn't passionate yet</h3>
-                        <p>I left Anthropology and studied Environmental and Sanitary Engineering. It taught me to read water, waste and land as systems. My thesis tested pulverised tyre rubber as a raw material for roof tiles. Getting a first job was hard, and I wasn't sure engineering was mine.</p>
-                    </li>
-                    <li class="story-step" data-step="2" data-year="2016&ndash;2021">
-                        <p class="story-step__when">2016&ndash;2021 &middot; Bogotá</p>
-                        <h3>Finding maps, where science meets art</h3>
-                        <p>I started as a freelance GIS analyst and added a postgraduate specialisation in GIS. Over five years I worked for ten clients on flood and hydrological models, impact assessments, territorial plans and drone surveys. In 2020 one of my maps won best cartography at the ESRI Colombia gallery.</p>
-                    </li>
-                    <li class="story-step" data-step="3" data-year="2021&ndash;2023">
-                        <p class="story-step__when">2021&ndash;2023 &middot; Enschede and Amsterdam</p>
-                        <h3>Digital twins, in the Netherlands</h3>
-                        <p>An ITC Excellence Scholarship took me to the University of Twente. My MSc thesis built a digital twin for solid waste in Tshwane, South Africa, and was named second-best geoinformation thesis in the Netherlands. I also modelled urban heat in 3D and mapped manufacturing sites at Philips.</p>
-                    </li>
-                    <li class="story-step" data-step="4" data-year="2023&ndash;now">
-                        <p class="story-step__when">2023&ndash;now &middot; Enschede</p>
-                        <h3>One model for water, heat and housing</h3>
-                        <p>My PhD connects the layers. I'm building an open-source digital twin platform, a decision tool for Vitens, and the papers and courses that share the method, so planners can see how one decision moves through the whole city.</p>
-                    </li>
-                </ol>
-            </div>
-        </div>
-    </section>
+    
 
     <!-- ===== RESEARCH ===== -->
     <section class="section" id="research" aria-labelledby="research-title">
@@ -310,36 +167,13 @@
             <div class="section__header">
                 <h2 class="section__title" id="research-title">My PhD: one model for water, heat and housing</h2>
             </div>
-            <p class="research__intro">Planners decide about water, heat and housing in separate tools, so the effects between them are easy to miss. My thesis at the University of Twente builds urban digital twins that hold the three sectors in one spatial model. It starts from the planner's question and works backwards to the indicators and data needed to answer it.</p>
-            <div class="research__grid">
-                <article class="research-card research-card--water">
-                    <h3>Water supply</h3>
-                    <p>A decision support system for Vitens that tests supply security, environmental impact and cost under different futures.</p>
-                    <ul>
-                        <li><a href="https://doi.org/10.1016/j.dib.2025.112310" target="_blank" rel="noopener">Indicators dataset (Data in Brief)</a></li>
-                    </ul>
-                </article>
-                <article class="research-card research-card--heat">
-                    <h3>Urban heat</h3>
-                    <p>A 3D digital twin of Enschede that calculates Physiological Equivalent Temperature and how design choices change it.</p>
-                    <ul>
-                        <li><a href="https://doi.org/10.5194/isprs-annals-X-4-2024-67-2024" target="_blank" rel="noopener">Heat stress framework (ISPRS Annals)</a></li>
-                        <li><a href="https://utwente.maps.arcgis.com/apps/webappviewer/index.html?id=ca1f19d5ecfb4820a5d1c0ae31d61563" target="_blank" rel="noopener">Open the Enschede twin</a></li>
-                    </ul>
-                </article>
-                <article class="research-card research-card--housing">
-                    <h3>Housing</h3>
-                    <p>Indicators that link drinking water and urban heat to where homes are provided, published as an open dataset.</p>
-                    <ul>
-                        <li><a href="https://doi.org/10.1016/j.dib.2025.112310" target="_blank" rel="noopener">Cross-sectoral dataset (Data in Brief)</a></li>
-                    </ul>
-                </article>
-            </div>
-            <div class="research__foot">
-                <a href="https://doi.org/10.1016/j.compenvurbsys.2026.102512" target="_blank" rel="noopener" class="link-arrow">The combined method, in CEUS <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-                <a href="https://doi.org/10.5194/isprs-annals-XII-4-W2-2026-33-2026" target="_blank" rel="noopener" class="link-arrow">From planning question to spatial database <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-                <a href="Presentation/" class="link-arrow">Scroll through CrossTwin <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-            </div>
+            <p class="research__intro">Planners handle these in separate tools and miss how they affect each other. I'm building an open-source platform that joins them (not yet published).</p>
+            <ul class="plain-list">
+                <li><b>Water supply:</b> a decision support system for Vitens.</li>
+                <li><b>Urban heat:</b> a <a href="https://utwente.maps.arcgis.com/apps/webappviewer/index.html?id=ca1f19d5ecfb4820a5d1c0ae31d61563" target="_blank" rel="noopener">3D digital twin of Enschede</a>.</li>
+                <li><b>Housing:</b> an <a href="https://doi.org/10.1016/j.dib.2025.112310" target="_blank" rel="noopener">open indicators dataset</a>.</li>
+            </ul>
+            <p class="research__intro" id="about">Ten years in GIS, including ten clients in Colombia and mapping for Philips. I teach Digital Twins at UNIGIS (VU Amsterdam). <a href="Pages/Background.html">My background and story</a></p>
         </div>
     </section>
 
@@ -347,17 +181,15 @@
     <section class="section section--alt" id="portfolio" aria-labelledby="portfolio-title">
         <div class="wrap">
             <div class="section__header">
-                <h2 class="section__title" id="portfolio-title">Projects you can click through</h2>
-                <p class="section__desc">Dashboards, digital twins and maps. Most of these are live, so go ahead and poke around.</p>
+                <h2 class="section__title" id="portfolio-title">Projects</h2>
             </div>
 
             <div class="portfolio__grid">
-                <div class="project-card project-card--featured">
+                <div class="project-card">
                     <img src="Assets/Images/Portafolio/pages/page-22.jpg" alt="Page from the cartographic portfolio showing a flood model map" class="project-card__img" loading="lazy">
                     <div class="project-card__body">
-                        <span class="project-card__tag">Start here</span>
-                        <h3>Cartographic Portfolio</h3>
-                        <p>22 selected maps, 3D visualizations, flood models, and environmental assessments spanning professional, academic, and personal projects (2016–2022).</p>
+                                                <h3>Cartographic Portfolio</h3>
+                        <p>22 maps, 3D visualizations and flood models, 2016–2022.</p>
                         <a href="Pages/Cartographic-Portfolio.html" class="project-card__link">
                             See the maps <i class="fas fa-arrow-right" aria-hidden="true"></i>
                         </a>
@@ -369,7 +201,7 @@
                     </div>
                     <div class="project-card__body">
                         <h3>CrossTwin presentation</h3>
-                        <p>A scroll-driven 3D walk through a digital twin of how a city's systems connect, from the geospatial foundation to the causal network. Presented at the PLAN Fall Meeting, November 2026.</p>
+                        <p>A scroll-driven 3D walk through how a city's systems connect.</p>
                         <a href="Presentation/" class="project-card__link">
                             Open the presentation <i class="fas fa-arrow-right" aria-hidden="true"></i>
                         </a>
@@ -379,75 +211,21 @@
                     <img src="Assets/Images/Projects/hatfield.jpg" alt="Dashboard of the Hatfield digital twin showing a collection route map, container saturation and fuel cost" class="project-card__img" loading="lazy">
                     <div class="project-card__body">
                         <h3>Hatfield Digital Twin: solid waste</h3>
-                        <p>ArcGIS Operations Dashboard for waste collection routes, container saturation, illegal dumping reports and fuel-cost analytics in Hatfield, Pretoria. Cited <span data-cite-doi="10.1016/j.scs.2024.105798" data-cite-format="n">64</span> times in its journal paper.</p>
+                        <p>A dashboard for waste collection in Pretoria. Its paper has <span data-cite-doi="10.1016/j.scs.2024.105798" data-cite-format="n">64</span> citations.</p>
                         <a href="https://utwente.maps.arcgis.com/apps/dashboards/58b298514229474e8607e02c4bdf944f" target="_blank" rel="noopener" class="project-card__link">
                             View project <i class="fas fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card">
-                    <img src="Assets/Images/Projects/pet.jpg" alt="The PET digital twin web app for Enschede, with a tree and building map and a geoprocessing panel" class="project-card__img" loading="lazy">
-                    <div class="project-card__body">
-                        <h3>PET Digital Twin: Enschede</h3>
-                        <p>ArcGIS Web App that models Physiological Equivalent Temperature for the municipality of Enschede, linking thermal comfort to urban design, land cover and climate.</p>
-                        <a href="https://utwente.maps.arcgis.com/apps/webappviewer/index.html?id=ca1f19d5ecfb4820a5d1c0ae31d61563" target="_blank" rel="noopener" class="project-card__link">
-                            View project <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="Assets/Images/Projects/bib-enricher.jpg" alt="The BibTeX Enricher start page with a drop zone for .bib files" class="project-card__img" loading="lazy">
-                    <div class="project-card__body">
-                        <h3>BibTeX Enricher</h3>
-                        <p>Upload a .bib file and fetch missing metadata in batch from CrossRef, OpenAlex, Semantic Scholar, Europe PMC, Unpaywall, DataCite and CORE.</p>
-                        <a href="https://ivan-cardenas.github.io/bib-enricher/" target="_blank" rel="noopener" class="project-card__link">
-                            View project <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="Assets/Images/Projects/is2h4c.jpg" alt="The IS2H4C dashboard with a 3D map of industrial energy flows and key indicators" class="project-card__img" loading="lazy">
-                    <div class="project-card__body">
-                        <h3>IS2H4C Digital Twin</h3>
-                        <p>Dashboard modelling hydrogen production, energy flows and industrial symbiosis networks for the Horizon Europe IS2H4C circular economy project.</p>
-                        <a href="https://is2h4c-dt.streamlit.app/" target="_blank" rel="noopener" class="project-card__link">
-                            View project <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card__img project-card__art" aria-hidden="true">
-                        <svg viewBox="0 0 220 140" width="220" height="140"><g fill="none" stroke="#17688f" stroke-width="1.6" stroke-linecap="round"><circle cx="110" cy="70" r="22" stroke="#d9482b" stroke-opacity=".5"/><circle cx="110" cy="70" r="36" stroke="#b9801a" stroke-opacity=".5"/><path d="M132.0 70.0 L170.0 70.0"/><path d="M131.3 75.7 L168.0 85.5"/><path d="M129.1 81.0 L162.0 100.0"/><path d="M125.6 85.6 L152.4 112.4"/><path d="M121.0 89.1 L140.0 122.0"/><path d="M115.7 91.3 L125.5 128.0"/><path d="M110.0 92.0 L110.0 130.0"/><path d="M104.3 91.3 L94.5 128.0"/><path d="M99.0 89.1 L80.0 122.0"/><path d="M94.4 85.6 L67.6 112.4"/><path d="M90.9 81.0 L58.0 100.0"/><path d="M88.7 75.7 L52.0 85.5"/><path d="M88.0 70.0 L50.0 70.0"/><path d="M88.7 64.3 L52.0 54.5"/><path d="M90.9 59.0 L58.0 40.0"/><path d="M94.4 54.4 L67.6 27.6"/><path d="M99.0 50.9 L80.0 18.0"/><path d="M104.3 48.7 L94.5 12.0"/><path d="M110.0 48.0 L110.0 10.0"/><path d="M115.7 48.7 L125.5 12.0"/><path d="M121.0 50.9 L140.0 18.0"/><path d="M125.6 54.4 L152.4 27.6"/><path d="M129.1 59.0 L162.0 40.0"/><path d="M131.3 64.3 L168.0 54.5"/><path d="M130.3 78.4 L143.3 83.8"/><path d="M118.4 90.3 L123.8 103.3"/><path d="M101.6 90.3 L96.2 103.3"/><path d="M89.7 78.4 L76.7 83.8"/><path d="M89.7 61.6 L76.7 56.2"/><path d="M101.6 49.7 L96.2 36.7"/><path d="M118.4 49.7 L123.8 36.7"/><path d="M130.3 61.6 L143.3 56.2"/></g><g fill="#d9482b"><circle cx="170.0" cy="70.0" r="2.6"/><circle cx="168.0" cy="85.5" r="2.6"/><circle cx="162.0" cy="100.0" r="2.6"/><circle cx="152.4" cy="112.4" r="2.6"/><circle cx="140.0" cy="122.0" r="2.6"/><circle cx="125.5" cy="128.0" r="2.6"/><circle cx="110.0" cy="130.0" r="2.6"/><circle cx="94.5" cy="128.0" r="2.6"/><circle cx="80.0" cy="122.0" r="2.6"/><circle cx="67.6" cy="112.4" r="2.6"/><circle cx="58.0" cy="100.0" r="2.6"/><circle cx="52.0" cy="85.5" r="2.6"/><circle cx="50.0" cy="70.0" r="2.6"/><circle cx="52.0" cy="54.5" r="2.6"/><circle cx="58.0" cy="40.0" r="2.6"/><circle cx="67.6" cy="27.6" r="2.6"/><circle cx="80.0" cy="18.0" r="2.6"/><circle cx="94.5" cy="12.0" r="2.6"/><circle cx="110.0" cy="10.0" r="2.6"/><circle cx="125.5" cy="12.0" r="2.6"/><circle cx="140.0" cy="18.0" r="2.6"/><circle cx="152.4" cy="27.6" r="2.6"/><circle cx="162.0" cy="40.0" r="2.6"/><circle cx="168.0" cy="54.5" r="2.6"/></g><circle cx="110" cy="70" r="5" fill="#0d1b24"/></svg>
-                    </div>
-                    <div class="project-card__body">
-                        <h3>VALUED Framework</h3>
-                        <p>Explore urban vulnerability hierarchies in deprived settlements through radial dendrograms with dynamic filtering and data export.</p>
-                        <a href="https://floodframework.streamlit.app/" target="_blank" rel="noopener" class="project-card__link">
-                            View project <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="Assets/Images/Projects/dashboard-tutorial.jpg" alt="Title slide of the Building a Digital Twin Dashboard lecture" class="project-card__img" loading="lazy">
-                    <div class="project-card__body">
-                        <h3>Dashboard tutorial</h3>
-                        <p>A lecture on building interactive spatial dashboards with Streamlit, from the Digital Twin Dashboard Workshop.</p>
-                        <a href="https://ivan-cardenas.github.io/Dashboard-Tutorial/" target="_blank" rel="noopener" class="project-card__link">
-                            View project <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="Assets/Images/Projects/papers-data.jpg" alt="The Research Archive page listing published papers and datasets" class="project-card__img" loading="lazy">
-                    <div class="project-card__body">
-                        <h3>Research papers data</h3>
-                        <p>Visual analysis of research publications and academic contributions.</p>
-                        <a href="https://ivan-cardenas.github.io/PapersData/" target="_blank" rel="noopener" class="project-card__link">
-                            View project <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
             </div>
+            <ul class="plain-list plain-list--cols">
+                <li><a href="https://utwente.maps.arcgis.com/apps/webappviewer/index.html?id=ca1f19d5ecfb4820a5d1c0ae31d61563" target="_blank" rel="noopener">PET Digital Twin: Enschede</a>: thermal comfort and urban design</li>
+                <li><a href="https://ivan-cardenas.github.io/bib-enricher/" target="_blank" rel="noopener">BibTeX Enricher</a>: fills in missing reference metadata</li>
+                <li><a href="https://is2h4c-dt.streamlit.app/" target="_blank" rel="noopener">IS2H4C Digital Twin</a>: hydrogen and energy flows</li>
+                <li><a href="https://floodframework.streamlit.app/" target="_blank" rel="noopener">VALUED Framework</a>: urban vulnerability in deprived settlements</li>
+                <li><a href="https://ivan-cardenas.github.io/Dashboard-Tutorial/" target="_blank" rel="noopener">Dashboard tutorial</a>: Streamlit lecture</li>
+                <li><a href="https://ivan-cardenas.github.io/PapersData/" target="_blank" rel="noopener">Research papers data</a>: publication analysis</li>
+            </ul>
         </div>
     </section>
 
@@ -456,7 +234,6 @@
         <div class="wrap">
             <div class="section__header">
                 <h2 class="section__title" id="publications-title">Latest publications</h2>
-                <p class="section__desc">Peer-reviewed papers, software and teaching material on urban digital twins. All open access.</p>
             </div>
             <div class="pubs">
                 <div class="pubs__year">
@@ -465,48 +242,32 @@
                         <li class="pub">
                             <h4><a href="https://doi.org/10.1016/j.compenvurbsys.2026.102512" target="_blank" rel="noopener">Where to start with urban Digital Twins? Backward-chaining key indicators for cross-sector water, heat, and housing impact analysis</a></h4>
                             <p>Cárdenas-León, I., Nourian, P., Koeva, M. N. &amp; Pfeffer, K. <em>Computers, Environment and Urban Systems</em>, 150, 102512.</p>
-                            <div class="pub__meta"><span class="pill">Journal article</span><span class="pill pill--oa">Open access</span><span class="pill pill--cite" data-cite-doi="10.1016/j.compenvurbsys.2026.102512" data-cite-format="pill" hidden>0 citations</span></div>
+                            <div class="pub__meta"><span class="pill pill--cite" data-cite-doi="10.1016/j.compenvurbsys.2026.102512" data-cite-format="pill" hidden>0 citations</span></div>
                         </li>
                         <li class="pub">
                             <h4><a href="https://doi.org/10.5194/isprs-annals-XII-4-W2-2026-33-2026" target="_blank" rel="noopener">From Planning Question to Spatial Database: A Geospatial Data Scheme-Aware Importer for Urban Digital Twins</a></h4>
                             <p>Cárdenas-León, I., Koeva, M., Nourian, P. &amp; Pfeffer, K. <em>ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences</em>, XII-4/W2-2026, 33.</p>
-                            <div class="pub__meta"><span class="pill">Conference paper</span><span class="pill pill--oa">Open access</span><span class="pill pill--cite" data-cite-doi="10.5194/isprs-annals-XII-4-W2-2026-33-2026" data-cite-format="pill" hidden>0 citations</span></div>
+                            <div class="pub__meta"><span class="pill pill--cite" data-cite-doi="10.5194/isprs-annals-XII-4-W2-2026-33-2026" data-cite-format="pill" hidden>0 citations</span></div>
                         </li>
                         <li class="pub">
                             <h4><a href="https://doi.org/10.1016/j.dib.2025.112310" target="_blank" rel="noopener">Cross-sectoral digital planning: Drinking Water–Urban Heat–Housing Provision indicators dataset</a></h4>
                             <p>Cárdenas-León, I., Nourian, P., Koeva, M. N. &amp; Pfeffer, K. <em>Data in Brief</em>, 64, 112310.</p>
-                            <div class="pub__meta"><span class="pill">Data paper</span><span class="pill pill--oa">Open access</span><span class="pill pill--cite" data-cite-doi="10.1016/j.dib.2025.112310" data-cite-format="pill">2 citations</span></div>
+                            <div class="pub__meta"><span class="pill pill--cite" data-cite-doi="10.1016/j.dib.2025.112310" data-cite-format="pill">2 citations</span></div>
                         </li>
                         <li class="pub">
                             <h4><a href="https://doi.org/10.5281/ZENODO.18980531" target="_blank" rel="noopener">BibTeX Enricher</a></h4>
                             <p>Cardenas-Leon, I. Zenodo, March 2026. Also: <a href="https://doi.org/10.5281/ZENODO.18980798" target="_blank" rel="noopener">the geospatial data importer for urban digital twins</a> and the <a href="https://doi.org/10.5281/ZENODO.18144984" target="_blank" rel="noopener">Digital Twin Dashboard Workshop</a>.</p>
-                            <div class="pub__meta"><span class="pill">Software</span><span class="pill pill--oa">Open access</span></div>
+                            <div class="pub__meta"></div>
                         </li>
                     </ol>
                 </div>
             </div>
             <p class="pubs__foot"><a href="Pages/Publications.html" class="link-arrow">All publications, 2023&ndash;2026 <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-            <p class="pubs__foot">Citation counts come from <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> and refresh each time the page loads. Scopus counts can differ. Full list on <a href="https://orcid.org/0009-0005-0245-633X" target="_blank" rel="noopener">ORCID</a> and the <a href="https://research.utwente.nl/en/persons/ivan-cardenas-leon/publications/" target="_blank" rel="noopener">University of Twente research profile</a>.</p>
+            <p class="pubs__foot">All open access. Citation counts from <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>.</p>
         </div>
     </section>
 
-    <!-- ===== ABOUT (teaser; full detail on Pages/Background.html) ===== -->
-    <section class="section section--alt" id="about" aria-labelledby="about-title">
-        <div class="wrap">
-            <div class="section__header">
-                <h2 class="section__title" id="about-title">About Iván</h2>
-            </div>
-            <p class="research__intro">I'm a geospatial specialist with ten years of experience in spatial data pipelines, urban digital twin platforms and production-ready geospatial tools. I started as an environmental engineer, found maps, and now research how planners can see water, heat and housing in one model.</p>
-            <ul class="more-grid">
-                <li><a href="Pages/Background.html#experience"><b>Experience</b><span>PhD, Philips, ITC and ten years of consulting</span></a></li>
-                <li><a href="Pages/Background.html#teaching"><b>Teaching</b><span>Digital twins, urban heat and 3D modelling</span></a></li>
-                <li><a href="Pages/Background.html#achievements"><b>Awards</b><span>Five awards and a scholarship since 2020</span></a></li>
-                <li><a href="Pages/Background.html#about"><b>Education and languages</b><span>MSc, postgraduate GIS, BEng</span></a></li>
-                <li><a href="Pages/Background.html#skills"><b>Tools</b><span>Geospatial, backend, frontend, design</span></a></li>
-                <li><a href="Pages/About-me.html"><b>My story</b><span>Why a cartographer, in the 21st century</span></a></li>
-            </ul>
-        </div>
-    </section>
+    
 
 
     <!-- ===== BLOG ===== -->
@@ -514,7 +275,6 @@
         <div class="wrap">
             <div class="section__header">
                 <h2 class="section__title" id="blog-title">Some things I've written</h2>
-                <p class="section__desc">Not tips or how-tos. Just my experience, the luck and the drama.</p>
             </div>
             <div class="blogteaser__grid">
                 <a href="Blog/Academia/How_did_I_land_a_PhD.html" class="blogteaser-card">
@@ -536,7 +296,7 @@
     <section class="store" id="store" aria-labelledby="store-title">
         <div class="store__inner">
             <h2 id="store-title">Find me at overlaymaps.com</h2>
-            <p>Overlay Maps is my online store. If you like the maps and projects here, that's where you can take a piece of them home.</p>
+            <p>My online map store.</p>
             <a href="https://overlaymaps.com" target="_blank" rel="noopener" class="btn">Visit overlaymaps.com <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
         </div>
     </section>
@@ -546,7 +306,7 @@
         <div class="wrap">
             <div class="section__header">
                 <h2 class="section__title" id="contact-title">Get in touch</h2>
-                <p class="section__desc">Open to research collaborations, digital twin and GIS projects, guest lectures and job offers.</p>
+                <p class="section__desc">Open to research, GIS projects, lectures and job offers.</p>
             </div>
 
             <div class="contact__grid">
@@ -644,26 +404,6 @@
         revealEls.forEach(el => el.classList.add('visible'));
     }
 
-    // ===== STORY: chapter that is mid-screen decides which layers show =====
-    const story = document.getElementById('story');
-    const storyYear = document.getElementById('story-year');
-    const steps = document.querySelectorAll('.story-step');
-    if (story && steps.length && 'IntersectionObserver' in window) {
-        story.dataset.step = '1';
-        storyYear.textContent = steps[0].dataset.year;
-        steps[0].classList.add('is-active');
-        const stepObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) return;
-                steps.forEach(el => el.classList.toggle('is-active', el === entry.target));
-                story.dataset.step = entry.target.dataset.step;
-                storyYear.textContent = entry.target.dataset.year;
-            });
-        }, { rootMargin: '-45% 0px -45% 0px' });
-        steps.forEach(el => stepObserver.observe(el));
-    }
-
-
     // ===== LIVE CITATION COUNTS (OpenAlex, no key needed) =====
     // Elements with data-cite-doi hold a fallback number in the HTML; this swaps in the current count.
     (function () {
@@ -692,16 +432,6 @@
             try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), counts })); } catch (e) {}
         }).catch(() => {});
     })();
-
-    // Pause the hero animation while it is off screen
-    const stackWrap = document.querySelector('.stack-wrap');
-    if (stackWrap && 'IntersectionObserver' in window) {
-        new IntersectionObserver(([entry]) => {
-            stackWrap.querySelectorAll('.layer, .legend__item').forEach(el => {
-                el.style.animationPlayState = entry.isIntersecting ? 'running' : 'paused';
-            });
-        }).observe(stackWrap);
-    }
     </script>
 
 </body>

@@ -63,14 +63,9 @@
     <nav class="nav" id="navbar">
         <a href="../index.html" class="nav__logo">Iván C<span>.</span></a>
         <ul class="nav__links" id="nav-links">
-            <li><a href="../index.html#research">Research</a></li>
-            <li><a href="../index.html#portfolio" class="nav__strong">Portfolio</a></li>
-            <li><a href="Publications.html" class="nav__strong">Publications</a></li>
-            <li><a href="../index.html#experience">Experience</a></li>
-            <li><a href="../index.html#about">About</a></li>
-            <li><a href="../Blog.html">Blog</a></li>
+            <li><a href="../index.html#portfolio">Portfolio</a></li>
+            <li><a href="Publications.html">Publications</a></li>
             <li><a href="../index.html#contact">Contact</a></li>
-            <li><a href="https://overlaymaps.com" target="_blank" rel="noopener" class="nav__store">Store <i class="fas fa-arrow-up-right-from-square" style="font-size:.7em"></i></a></li>
         </ul>
         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
             <i class="fas fa-bars"></i>
@@ -81,10 +76,68 @@
     <header class="blog-index-hero">
         <h1>Background</h1>
         <p>Experience, teaching, awards, education and tools.</p>
-        <nav class="page-toc" aria-label="On this page"><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#achievements">Awards</a><a href="#about">Education</a><a href="#skills">Tools</a></nav>
+        <nav class="page-toc" aria-label="On this page"><a href="#story">My story</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#achievements">Awards</a><a href="#about">Education</a><a href="#skills">Tools</a></nav>
     </header>
 
     <main id="main">
+<!-- ===== STORY (scroll-driven) ===== -->
+    <section class="section story" id="story" data-step="4" aria-labelledby="story-title">
+        <div class="wrap">
+            <div class="section__header">
+                <h2 class="section__title" id="story-title">How I got here: from water to one model of the whole city</h2>
+                <p class="section__desc">Four chapters. Each one added a layer to what I can do. Scroll to watch the stack build.</p>
+            </div>
+            <div class="story__grid">
+                <div class="story__sticky">
+                    <p class="story__year" id="story-year" aria-hidden="true">2023&ndash;now</p>
+                    <div class="stack" role="img" aria-label="Map layers added chapter by chapter: water, land and plans, heat, then all connected in one model.">
+                        <div class="stack__scene" aria-hidden="true">
+                            <div class="slayer slayer--water">
+                                <svg viewBox="0 0 200 200" preserveAspectRatio="none"><rect width="200" height="200" fill="#17688f" fill-opacity=".10"/><path d="M-10 150 C 30 120, 50 170, 90 120 S 150 80, 210 40" fill="none" stroke="#17688f" stroke-width="12" stroke-opacity=".35" stroke-linecap="round"/><path d="M-10 150 C 30 120, 50 170, 90 120 S 150 80, 210 40" fill="none" stroke="#17688f" stroke-width="3" stroke-linecap="round"/><g fill="none" stroke="#17688f" stroke-opacity=".5"><path d="M0 60 C 40 40, 80 70, 120 50 S 180 30, 200 45"/><path d="M0 80 C 40 60, 80 90, 120 70 S 180 50, 200 65"/></g></svg>
+                            </div>
+                            <div class="slayer slayer--heat">
+                                <svg viewBox="0 0 200 200" preserveAspectRatio="none"><defs><radialGradient id="hg2"><stop offset="0" stop-color="#d9482b" stop-opacity=".95"/><stop offset=".55" stop-color="#e98a2b" stop-opacity=".55"/><stop offset="1" stop-color="#f0c040" stop-opacity="0"/></radialGradient></defs><rect width="200" height="200" fill="#f0c040" fill-opacity=".10"/><circle cx="70" cy="75" r="62" fill="url(#hg2)"/><circle cx="145" cy="130" r="52" fill="url(#hg2)"/><circle cx="60" cy="160" r="34" fill="url(#hg2)"/></svg>
+                            </div>
+                            <div class="slayer slayer--housing">
+                                <svg viewBox="0 0 200 200" preserveAspectRatio="none"><rect width="200" height="200" fill="#b9801a" fill-opacity=".07"/><g fill="#b9801a"><rect x="14" y="14" width="34" height="26" fill-opacity=".85"/><rect x="56" y="14" width="22" height="26" fill-opacity=".45"/><rect x="86" y="14" width="40" height="26" fill-opacity=".7"/><rect x="134" y="14" width="52" height="26" fill-opacity=".35"/><rect x="14" y="50" width="22" height="40" fill-opacity=".5"/><rect x="44" y="50" width="48" height="40" fill-opacity=".9"/><rect x="100" y="50" width="30" height="40" fill-opacity=".4"/><rect x="138" y="50" width="48" height="40" fill-opacity=".75"/><rect x="14" y="100" width="40" height="30" fill-opacity=".7"/><rect x="62" y="100" width="26" height="30" fill-opacity=".35"/><rect x="96" y="100" width="34" height="30" fill-opacity=".85"/><rect x="138" y="100" width="48" height="30" fill-opacity=".5"/><rect x="14" y="140" width="30" height="46" fill-opacity=".4"/><rect x="52" y="140" width="52" height="46" fill-opacity=".8"/><rect x="112" y="140" width="22" height="46" fill-opacity=".6"/><rect x="142" y="140" width="44" height="46" fill-opacity=".45"/></g></svg>
+                            </div>
+                            <div class="story__axis"></div>
+                        </div>
+                    </div>
+                    <ul class="legend legend--story" aria-label="Layers added so far">
+                        <li class="legend__item sl-1" style="--c:var(--accent)"><i></i><b>Water</b><span>Water and waste as systems, from engineering</span></li>
+                        <li class="legend__item sl-2" style="--c:var(--housing)"><i></i><b>Land and plans</b><span>Maps, impact studies and territorial plans for clients</span></li>
+                        <li class="legend__item sl-3" style="--c:var(--heat)"><i></i><b>Heat and waste twins</b><span>Digital twins in the Netherlands and South Africa</span></li>
+                        <li class="legend__item sl-4" style="--c:var(--text-strong)"><i></i><b>One model</b><span>Water, heat and housing connected for planners</span></li>
+                    </ul>
+                </div>
+
+                <ol class="story__steps">
+                    <li class="story-step" data-step="1" data-year="2009&ndash;2015">
+                        <p class="story-step__when">2009&ndash;2015 &middot; Bogotá</p>
+                        <h3>An engineer who wasn't passionate yet</h3>
+                        <p>I left Anthropology and studied Environmental and Sanitary Engineering. It taught me to read water, waste and land as systems. My thesis tested pulverised tyre rubber as a raw material for roof tiles. Getting a first job was hard, and I wasn't sure engineering was mine.</p>
+                    </li>
+                    <li class="story-step" data-step="2" data-year="2016&ndash;2021">
+                        <p class="story-step__when">2016&ndash;2021 &middot; Bogotá</p>
+                        <h3>Finding maps, where science meets art</h3>
+                        <p>I started as a freelance GIS analyst and added a postgraduate specialisation in GIS. Over five years I worked for ten clients on flood and hydrological models, impact assessments, territorial plans and drone surveys. In 2020 one of my maps won best cartography at the ESRI Colombia gallery.</p>
+                    </li>
+                    <li class="story-step" data-step="3" data-year="2021&ndash;2023">
+                        <p class="story-step__when">2021&ndash;2023 &middot; Enschede and Amsterdam</p>
+                        <h3>Digital twins, in the Netherlands</h3>
+                        <p>An ITC Excellence Scholarship took me to the University of Twente. My MSc thesis built a digital twin for solid waste in Tshwane, South Africa, and was named second-best geoinformation thesis in the Netherlands. I also modelled urban heat in 3D and mapped manufacturing sites at Philips.</p>
+                    </li>
+                    <li class="story-step" data-step="4" data-year="2023&ndash;now">
+                        <p class="story-step__when">2023&ndash;now &middot; Enschede</p>
+                        <h3>One model for water, heat and housing</h3>
+                        <p>My PhD connects the layers. I'm building an open-source digital twin platform, a decision tool for Vitens, and the papers and courses that share the method, so planners can see how one decision moves through the whole city.</p>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
     <!-- ===== EXPERIENCE ===== -->
     <section class="section" id="experience" aria-labelledby="experience-title">
         <div class="wrap">
@@ -347,7 +400,10 @@
     <footer class="footer">
         <p>&copy; <script>document.write(new Date().getFullYear())</script> Iván Cárdenas-León</p>
         <div class="footer__links">
+            <a href="../index.html#research">Research</a>
             <a href="../index.html#portfolio">Portfolio</a>
+            <a href="Publications.html">Publications</a>
+            <a href="Background.html">Background</a>
             <a href="../Blog.html">Blog</a>
             <a href="https://overlaymaps.com" target="_blank" rel="noopener">Store</a>
         </div>
@@ -366,5 +422,28 @@
         window.addEventListener('scroll', () => document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50));
         document.getElementById('nav-toggle').addEventListener('click', () => document.getElementById('nav-links').classList.toggle('open'));
     </script>
+<script>
+(function(){
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // ===== STORY: chapter that is mid-screen decides which layers show =====
+    const story = document.getElementById('story');
+    const storyYear = document.getElementById('story-year');
+    const steps = document.querySelectorAll('.story-step');
+    if (story && steps.length && 'IntersectionObserver' in window) {
+        story.dataset.step = '1';
+        storyYear.textContent = steps[0].dataset.year;
+        steps[0].classList.add('is-active');
+        const stepObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                steps.forEach(el => el.classList.toggle('is-active', el === entry.target));
+                story.dataset.step = entry.target.dataset.step;
+                storyYear.textContent = entry.target.dataset.year;
+            });
+        }, { rootMargin: '-45% 0px -45% 0px' });
+        steps.forEach(el => stepObserver.observe(el));
+    }
+})();
+</script>
 </body>
 </html>
